@@ -1,0 +1,25 @@
+{
+  "name": "collabwrite-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "collaborative-editor",
+    "socket.io",
+    "express"
+  ],
+  "author": "Siddhi Pawar <siddhi019@gmail.com>",
+  "license": "ISC",
+  "description": "Backend server for CollabWrite real-time collaborative document editor",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "groq-sdk": "^1.2.0",
+    "mongoose": "^8.23.0",
+    "socket.io": "^4.8.3"
+  }
+}
