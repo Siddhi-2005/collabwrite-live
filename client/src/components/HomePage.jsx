@@ -70,10 +70,18 @@ function HomePage() {
           max-width: 1100px;
           margin: 0 auto;
           width: 100%;
-          padding: 0 40px;
+          padding: 32px 40px;
           gap: 80px;
           align-items: center;
-          min-height: calc(100vh - 65px);
+        }
+
+        .cw-footer {
+          text-align: center;
+          padding: 16px 24px;
+          font-size: 0.75rem;
+          color: #8a8478;
+          border-top: 1px solid #ddd9d1;
+          letter-spacing: 0.03em;
         }
 
         .cw-left h1 {
@@ -338,7 +346,7 @@ function HomePage() {
                   id="uname"
                   className="cw-input"
                   type="text"
-                  placeholder="e.g. Aryan"
+                  placeholder="e.g. Siddhi"
                   value={userName}
                   onChange={(e) => setUserName(e.target.value)}
                   required
@@ -404,6 +412,10 @@ function HomePage() {
             </div>
           </div>
         </main>
+
+        <footer className="cw-footer">
+          CollabWrite · Built by Siddhi Pawar
+        </footer>
       </div>
     </>
   );

@@ -330,7 +330,7 @@ function PublicView() {
             />
 
             <div className="pv-footer">
-              CollabWrite · Collaborative document editor
+              CollabWrite · Built by Siddhi Pawar
             </div>
           </div>
         )}

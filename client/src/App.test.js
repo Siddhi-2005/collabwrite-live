@@ -15,7 +15,8 @@ describe('HomePage', () => {
   test('renders CollabWrite join form and toggles private room password field', () => {
     render(<HomePage />);
 
-    expect(screen.getByText(/CollabWrite/i)).toBeInTheDocument();
+    expect(screen.getByText(/^CollabWrite$/i)).toBeInTheDocument();
+    expect(screen.getByText(/Built by Siddhi Pawar/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/Your name/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/Room name/i)).toBeInTheDocument();
 
